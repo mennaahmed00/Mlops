@@ -1,0 +1,1 @@
+FROM hf.co/unsloth/Qwen3.5-4B-GGUF:UD-Q4_K_XL
